@@ -1,63 +1,214 @@
-<<<<<<< HEAD
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🚗 Car Rental Website
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A full-stack **Car Rental Website** that allows users to browse available cars, book vehicles online, and manage rentals with an intuitive interface. The project includes an **Admin Dashboard** for managing cars, bookings, and users, making the rental process simple and efficient.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 🌐 Live Demo
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+🔗 **Live Website:** https://car-rental-website-1-mnnp.onrender.com/
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 📂 GitHub Repository
 
-## Learning Laravel
+🔗 **Repository:** https://github.com/Ayushipatel20/car_rental
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 📸 Preview
 
-## Laravel Sponsors
+> Add screenshots of your homepage, car listing page, booking page, and admin dashboard here.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+| Home Page | Blog page |
+|-----------|--------------|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e645724b-e14e-4026-84a6-4910105963b9" /> |<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3bb31406-2c31-42de-b97e-241c5d723fa5" /> |
 
-### Premium Partners
+| Car Page | Admin Dashboard |
+|--------------|-----------------|
+| <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/66fea4bc-b255-45f8-ae70-67400e9b1f5d" /> | <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/70c37d04-7185-45e5-a217-4983586a23bf" /> |
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+---
 
-## Contributing
+## ✨ Features
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 👤 User Features
 
-## Code of Conduct
+- Browse available rental cars
+- View detailed car information
+- Search and filter vehicles
+- Book cars online
+- Responsive user interface
+- Contact form
+- Easy navigation
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 🔑 Admin Features
 
-## Security Vulnerabilities
+- Secure Admin Login
+- Add new cars
+- Update vehicle details
+- Delete vehicles
+- Manage customer bookings
+- View booking history
+- Manage website content
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
 
-## License
+## 🛠️ Tech Stack
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-=======
-# car_rental_website
->>>>>>> 6aa243e5d243d7fac7acdbd58a06900a16a5f1af
+### Frontend
+
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+
+### Backend
+
+- PHP
+
+### Database
+
+- MySQL
+
+### Server
+
+- XAMPP (Development)
+- Render (Deployment)
+
+---
+
+## 📂 Project Structure
+
+```
+car_rental/
+│
+├── admin/
+├── css/
+├── js/
+├── images/
+├── database/
+├── includes/
+├── uploads/
+├── index.php
+├── login.php
+├── booking.php
+├── contact.php
+├── about.php
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/Ayushipatel20/car_rental.git
+```
+
+### 2️⃣ Open the Project
+
+```bash
+cd car_rental
+```
+
+### 3️⃣ Start XAMPP
+
+- Start **Apache**
+- Start **MySQL**
+
+### 4️⃣ Import Database
+
+- Open **phpMyAdmin**
+- Create a new database
+- Import the provided SQL file
+
+### 5️⃣ Configure Database
+
+Update your database credentials inside the configuration file.
+
+```php
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "car_rental";
+```
+
+### 6️⃣ Run the Project
+
+```
+http://localhost/car_rental
+```
+
+---
+
+## 💻 Screens
+
+- Home Page
+- About Page
+- Car Listing
+- Booking Page
+- Contact Page
+- Login Page
+- Admin Dashboard
+
+---
+
+## 🚀 Future Improvements
+
+- Online Payment Integration
+- Email Notifications
+- User Dashboard
+- Booking Cancellation
+- Reviews & Ratings
+- Wishlist
+- OTP Authentication
+- Google Maps Integration
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push the branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 📬 Contact
+
+**Ayushi Patel**
+
+🌐 GitHub: https://github.com/Ayushipatel20
+
+💼 LinkedIn: www.linkedin.com/in/patel-ayushi-384553297
+
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, don't forget to **⭐ Star** the repository!
+
+---
+
+### Made with ❤️ by Ayushi Patel
